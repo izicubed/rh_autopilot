@@ -1,0 +1,33 @@
+<!--
+  Autopilot Run-page patch.
+
+  Add the two lines below to src/server/templates/run.html, directly UNDER the
+  main timer block and ABOVE the race-control buttons (the <div class="control-set">
+  that holds the heat selector and Start/Stop/Save/Discard buttons).
+
+  Find this existing markup inside <div id="main_panel"> → <div class="panel-content ...">:
+
+        <div class="timer">
+          <div class="timing-clock">
+            ...
+            <div class="time-display">--:--</div>
+          </div>
+        </div>
+
+        <!--Buttons for controlling the race-->
+        <div class="control-set">
+
+  ...and insert the Autopilot block between the closing </div> of .timer and the
+  "Buttons for controlling the race" comment, so it reads:
+-->
+
+		<div class="time-display">--:--</div>
+			</div>
+		</div>
+
+		<!-- Autopilot plugin: automatic heat sequencing controls -->
+		<div id="autopilot-panel"></div>
+		<script type="text/javascript" src="/autopilot/autopilot.js?{{ serverInfo['release_version'] | urlencode }}"></script>
+
+		<!--Buttons for controlling the race-->
+		<div class="control-set">

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+autopilot_config.json
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

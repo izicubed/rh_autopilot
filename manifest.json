@@ -1,0 +1,7 @@
+{
+    "name": "Autopilot",
+    "author": "RotorHazard",
+    "description": "Automatic heat sequencing on the Run page: Start/Pause/Stop controls and timing fields (time between groups, start delay, post-finish delay). Schedules each heat via the standard schedule-race mechanism, holds after finish, then saves and advances to the next group automatically.",
+    "version": "1.0.0",
+    "required_rhapi_version": "1.0"
+}
